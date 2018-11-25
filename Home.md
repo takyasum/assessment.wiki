@@ -6,4 +6,4 @@
 Chromeでしか動作しません。
 
 ### 診断結果
- [](Result)
+ [こちら](https://github.com/takyasum/assessment/wiki/Result)](Result)
